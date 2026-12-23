@@ -1,5 +1,5 @@
 // BFMIDI Editor — Service Worker (gerado por webApp/build.mjs).
-const CACHE_NAME = 'bfmidi-prod-8bac051c19f1';
+const CACHE_NAME = 'bfmidi-prod-d6413064c8dd';
 const APP_SHELL = [
   './',
   './index.html',
